@@ -23,7 +23,7 @@
 
 ## 💰 Projeto em destaque
 
-**[Meu Dinheiro](https://rvalmeida77-rgb.github.io/meu-dinheiro/)**: controle financeiro pessoal, desenvolvido com auxílio de IA.
+**[Meu Dinheiro](https://rvalmeida77-rgb.github.io/Meu-Dinheiro/)**: controle financeiro pessoal, desenvolvido com auxílio de IA.
 
 ## 🎯 Objetivo
 
