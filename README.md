@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**rvalmeida77-rgb/rvalmeida77-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Ryan
 
-Here are some ideas to get you started:
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Estou iniciando minha jornada na área de desenvolvimento de software.
+
+### 🚀 Tecnologias e estudos
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Lógica de programação
+
+### 📚 Atualmente aprendendo
+
+- Desenvolvimento Web
+- Programação
+- Git e GitHub
+
+### 🎯 Objetivo
+
+Evoluir constantemente na área de tecnologia, desenvolver projetos práticos e aprimorar minhas habilidades como desenvolvedor.
+
+---
+
+Obrigado pela visita! 😊
