@@ -1,28 +1,38 @@
+<div align="center">
 
-# Olá! Eu sou Ryan
+![Topo](https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:7c3aed&height=180&section=header&text=Ryan%20Almeida&fontColor=ffffff&fontSize=48&animation=fadeIn)
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
+![Digitando](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B83FF&center=true&vCenter=true&width=500&lines=Ol%C3%A1!+%F0%9F%91%8B;Estudante+de+ADS;Desenvolvedor+em+forma%C3%A7%C3%A3o)
 
-💻 Estou iniciando minha jornada na área de desenvolvimento de software.
+</div>
 
-### 🚀 Tecnologias e estudos
+## 👨‍💻 Sobre mim
 
-- HTML
-- CSS
-- JavaScript
-- Python
-- Lógica de programação
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)  
+💻 Iniciando minha jornada no desenvolvimento de software
 
-### 📚 Atualmente aprendendo
+## 🚀 Tecnologias e estudos
 
-- Desenvolvimento Web
-- Programação
-- Git e GitHub
+<div align="center">
 
-### 🎯 Objetivo
+![Tecnologias](https://skillicons.dev/icons?i=html,css,js,py,git,github)
 
-Evoluir constantemente na área de tecnologia, desenvolver projetos práticos e aprimorar minhas habilidades como desenvolvedor.
+</div>
 
----
+📚 Desenvolvimento Web • Lógica de programação • Git e GitHub
 
-Obrigado pela visita! 😊
+## 💰 Projeto em destaque
+
+**[Meu Dinheiro](https://rvalmeida77-rgb.github.io/meu-dinheiro/)**: controle financeiro pessoal, desenvolvido com auxílio de IA.
+
+## 🎯 Objetivo
+
+Evoluir na área de tecnologia, criando projetos práticos e aprimorando minhas habilidades.
+
+<div align="center">
+
+**Obrigado pela visita! 😊**
+
+![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:7c3aed&height=100&section=footer)
+
+</div>
